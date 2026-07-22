@@ -1,0 +1,32 @@
+/* ===== RESPONSIVE (móvil y tablet) ===== */
+/* Se activa cuando la pantalla mide 768px o menos */
+@media (max-width: 768px) {
+
+  /* Navbar: apila logo y enlaces en columna */
+  .navbar {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md);
+  }
+
+  .navbar__links {
+    gap: var(--spacing-sm);
+  }
+
+  /* Hero: reduce el tamaño del título */
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  /* Acerca de: apila foto arriba y texto abajo, centrado */
+  .about {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-lg);
+  }
+
+  .about__img {
+    width: 200px;
+    height: 200px;
+  }
+}

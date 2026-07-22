@@ -1,0 +1,35 @@
+:root {
+  /* :root apunta al <html>. Todo lo definido aquí es global. */
+
+/* 🎨 Colores (estilo oscuro elegante) */
+  --color-bg: #0f172a;          /* Fondo principal (azul noche) */
+  --color-text: #e2e8f0;        /* Texto principal (casi blanco) */
+  --color-primary: #38bdf8;     /* Acento (celeste brillante) */
+  --color-secondary: #94a3b8;   /* Texto secundario (gris) */
+  --color-surface: #1e293b;     /* Fondo de tarjetas/navbar */
+
+  /* 🔤 Tipografía */
+  --font-main: 'Segoe UI', system-ui, sans-serif;
+  --font-size-base: 16px;
+
+  /* 📏 Espaciados (escala consistente) */
+  --spacing-sm: 0.5rem;   /* 8px  */
+  --spacing-md: 1rem;     /* 16px */
+  --spacing-lg: 2rem;     /* 32px */
+  --spacing-xl: 4rem;     /* 64px */
+
+  /* 📦 Otros */
+  --max-width: 1100px;    /* Ancho máximo del contenido */
+  --radius: 8px;          /* Redondeo de esquinas */
+}
+
+
+/* ===== TEMA CLARO ===== */
+/* Se activa cuando el <html> tiene la clase "light-theme" */
+.light-theme {
+  --color-bg: #ffffff;
+  --color-text: #1a1a1a;
+  --color-primary: #2563eb;
+  --color-secondary: #475569;
+  --color-surface: #f1f5f9;
+}

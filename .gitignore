@@ -1,0 +1,13 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+
+# Dependencias (futuro, si usas React)
+node_modules/
+
+# Logs
+*.log
